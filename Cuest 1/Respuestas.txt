@@ -1,0 +1,26 @@
+Revisar el Examen
+
+Preguntas **** Puntos **** Correctas
+--------------------------------------------------------------------------------
+Pregrunta 1  *** 0 ****** Inciso b
+Pregrunta 2  *** 0 ****** Inciso c
+Pregrunta 3  *** 0 ****** Inciso c
+Pregrunta 4  *** 0 ****** Inciso b
+Pregrunta 5  *** 0 ****** Inciso c
+Pregrunta 6  *** 0 ****** Inciso c
+Pregrunta 7  *** 5 ****** Inciso b
+Pregrunta 8  *** 5 ****** Inciso b
+Pregrunta 9  *** 0 ****** Inciso a
+Pregrunta 10 *** 5 ****** Inciso b
+Pregrunta 11 *** 0 ****** Inciso a
+Pregrunta 12 *** 5 ****** Inciso b
+Pregrunta 13 *** 0 ****** Inciso a
+Pregrunta 14 *** 0 ****** Inciso a
+Pregrunta 15 *** 0 ****** Inciso a
+Pregrunta 16 *** 5 ****** Inciso b
+Pregrunta 17 *** 0 ****** Inciso a
+Pregrunta 18 *** 5 ****** Inciso b
+Pregrunta 19 *** 5 ****** Inciso b
+Pregrunta 20 *** 5 ****** Inciso b 
+
+--------------------------------------------------------------------------------
